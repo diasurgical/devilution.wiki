@@ -9,7 +9,6 @@ In general we've found that the original code mostly used [Windows Data Types](h
 Some globals and parameters are using a hungarian notation specifying the type. The ones we've identified for now are the following:
 
 ```cpp
-int nLen;
 BYTE bLen;
 BOOL bLen; // note that BYTE and BOOL are only distinguishable in context
 WORD wLen;
@@ -18,7 +17,9 @@ static BOOL sgbSomeFlag;
 static DWORD sgdwSomeDword;
 ```
 
-For any other variables and parameters try to stick to these as well as outlined below.
+The `n` name prefix (`nLen`) seems to be inconsistently used in regards to variable size.
+
+For any other variables and parameters try to stick to these as well, as outlined below.
 
 ## Booleans
 
