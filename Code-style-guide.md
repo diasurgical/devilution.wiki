@@ -17,7 +17,7 @@ static BOOL sgbSomeFlag;
 static DWORD sgdwSomeDword;
 ```
 
-The `n` name prefix (`nLen`) seems to be inconsistently used in regards to variable size.
+The `n` name prefix (`nLen`) seems to be inconsistently used in regards to variable size, usually just meaning some count or flag.
 
 For any other variables and parameters try to stick to these as well, as outlined below.
 
