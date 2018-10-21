@@ -55,7 +55,7 @@ Null-pointers should use `NULL` instead of `0` to stand out more between numeric
 
 ## Increments and decrements
 
-* Avoid all increments/decrements used as expressions and try to rewrite the code to include them as statements unless it'd prevent the compiler from generating binary-exactly.
+* Avoid all increments/decrements used as expressions and try to rewrite the code to include them as statements unless it'd prevent the compiler from generating binary-exactly or contradict with other information we have (like all local variable names).
 
   Avoid:
   ```cpp
