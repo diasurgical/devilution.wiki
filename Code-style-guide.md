@@ -18,7 +18,7 @@ To maintain a consistent code style between those types, the WinAPI defines `TRU
 
   *Reasoning*: We've found that a lot of DirectDraw code is based closely on DX SDK samples, which use `BYTE` in these cases.
 
-* 16-bit: TBD. Both `USHORT` and `WORD` would be possible, but no definitive hints as to the correct one are found yet.
+* 16-bit: Use the WinAPI typedef `WORD` for that. Theoretically both `USHORT` and `WORD` would be possible, but no definitive hints as to the correct one are found yet, so for now we are just choosing one.
 
 * 32-bit: Use the WinAPI typedef `DWORD` for that.
 
