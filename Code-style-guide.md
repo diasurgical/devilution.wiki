@@ -22,7 +22,7 @@ For any other variables and parameters try to stick to these as well as outlined
 
 ## Booleans
 
-Most of the code uses standard WinAPI `BOOL` (32-bit) as boolean type. However, some of the code (esp. networking code) uses byte-sized boolean values. For these a regular `char` should be used.
+Most of the code uses standard WinAPI `BOOL` (32-bit) as boolean type. However, some of the code (esp. networking code) uses byte-sized boolean values. For these a `BYTE` should be used.
 
 To maintain a consistent code style between those types, the WinAPI defines `TRUE`/`FALSE` should be used in any case as boolean literals.
 
