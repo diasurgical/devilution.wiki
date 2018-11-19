@@ -10,7 +10,8 @@ Some globals and parameters are using a hungarian notation specifying the type. 
 
 ```cpp
 BYTE bLen;
-BOOL bLen; // note that BYTE and BOOL are only distinguishable in context
+BOOLEAN bLen; // byte-sized bool - note that BYTE and BOOLEAN are only distinguishable in context
+BOOL bLen; // BOOL is 32bit
 WORD wLen;
 DWORD dwLen;
 static BOOL sgbSomeFlag;
@@ -23,7 +24,7 @@ For any other variables and parameters try to stick to these as well, as outline
 
 ## Booleans
 
-Most of the code uses standard WinAPI `BOOL` (32-bit) as boolean type. However, some of the code (esp. networking code) uses byte-sized boolean values. For these a `BYTE` should be used.
+Most of the code uses standard WinAPI `BOOL` (32-bit) as boolean type. However, some of the code (esp. networking code) uses byte-sized boolean values. For these a `BOOLEAN` should be used.
 
 To maintain a consistent code style between those types, the WinAPI defines `TRUE`/`FALSE` should be used in any case as boolean literals.
 
