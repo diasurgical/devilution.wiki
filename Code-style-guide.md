@@ -1,3 +1,7 @@
+# C vs C++
+
+Even though the source files are confirmed to end with `.cpp`, all Diablo code was C code.
+
 # Formatting
 
 We have set up a [`.clang-format`](https://github.com/diasurgical/devilution/blob/nightly/.clang-format) definition that should be used for automatically formatting the code to the project code style. The formatting is based on [WebKit-code style](https://webkit.org/code-style-guidelines/), with some adjustments to better fit what has been found to be the original code style. Note that we only follow the formatting part of the WebKit style (i.e. everything `clang-format` automatically cleans up).
