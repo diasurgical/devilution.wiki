@@ -6,6 +6,27 @@ Even though the source files are confirmed to end with `.cpp`, all Diablo code w
 
 We have set up a [`.clang-format`](https://github.com/diasurgical/devilution/blob/nightly/.clang-format) definition that should be used for automatically formatting the code to the project code style. The formatting is based on [WebKit-code style](https://webkit.org/code-style-guidelines/), with some adjustments to better fit what has been found to be the original code style. Note that we only follow the formatting part of the WebKit style (i.e. everything `clang-format` automatically cleans up).
 
+Since the source code must compile as C code, local variable declarations are separated from statements. To keep uniform formatting, insert a new line between the local variable declarations and statements of functions. See the example below:
+
+*good*:
+```c
+int f() {
+	int x;
+
+	x = 5;
+	return x;
+}
+```
+
+*bad*:
+```c
+int f() {
+	int x;
+	x = 5;
+	return x;
+}
+```
+
 # Data types
 
 In general we've found that the original code mostly used [Windows Data Types](https://docs.microsoft.com/en-us/windows/desktop/winprog/windows-data-types).
