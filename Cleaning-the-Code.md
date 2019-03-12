@@ -14,6 +14,9 @@ reboot
 
 ## The clean up process
 ### Cleaning up the code
+![](http://www.cs.virginia.edu/~evans/cs216/guides/x86-registers.png)
+[Guide to x86 Assembly](http://www.cs.virginia.edu/~evans/cs216/guides/x86.html)
+
 ### Comparing to the original
 
 `docker run -ti --rm -v $(pwd):/root/devilution -e MAKE_BUILD=pdb diasurgical/riivaaja`
