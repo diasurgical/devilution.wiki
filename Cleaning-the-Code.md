@@ -2,14 +2,32 @@ Current status https://github.com/diasurgical/devilution/milestone/3
 
 ## Tools
 * https://docs.docker.com/install/
+`docker adduser YOURUSER docker`
+reboot
+* https://hub.docker.com/signup
+`docker login`
 * https://github.com/diasurgical/devilution-comparer
 
 ## Helpful resources
 * https://github.com/diasurgical/scalpel/blob/master/psx/_dump_/_dump_merge_types_/types.h
 * https://github.com/nomdenom/devil-beta/tree/master/Source
 
+## The clean up process
+### Cleaning up the code
+### Comparing to the original
+
+`docker run -ti --rm -v $(pwd):/root/devilution -e MAKE_BUILD=pdb diasurgical/riivaaja`
+If you are on Windows you will have to replace `$(pwd)` with the project path.
+
+`./devilution-comparer Diablo_109.exe Diablo.exe mpqapi_reg_store_modification_time`
+
+diff `orig.asm` `compare.asm`
+
+Memory addresses are expected to differ as they are currently not aligned.
+
 ## Handling Git
 If you are some what unfamiliar with Git here are some easy steps to follow.
+* https://www.gitkraken.com/
 
 Start by making your own fork of Devilution:
 https://github.com/diasurgical/devilution
@@ -26,8 +44,9 @@ git fetch --all -p
 git checkout -b FUNCTION devilution/master
 ```
 
-Each time your down :
+Each time your done:
 ```
 git commit -am "FUNCTION bin exact"
 git push origin FUNCTION
 ```
+Then go to https://github.com/diasurgical/devilution/pulls and open a new pull request based on your branch.
