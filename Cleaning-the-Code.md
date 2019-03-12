@@ -26,7 +26,7 @@ diff `orig.asm` `compare.asm`
 Memory addresses are expected to differ as they are currently not aligned.
 
 ## Handling Git
-If you are some what unfamiliar with Git here are some easy steps to follow.
+If you are somewhat unfamiliar with Git here are some easy steps to follow.
 * https://www.gitkraken.com/
 
 Start by making your own fork of Devilution:
