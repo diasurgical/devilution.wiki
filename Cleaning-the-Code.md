@@ -41,12 +41,12 @@ git remote add diasurgical https://github.com/diasurgical/devilution.git
 Each time you start working on a function:
 ```
 git fetch --all -p
-git checkout -b FUNCTION devilution/master
+git checkout -b FUNCTION_NAME devilution/master
 ```
 
 Each time your done:
 ```
-git commit -am "FUNCTION bin exact"
-git push origin FUNCTION
+git commit -am "FUNCTION_NAME bin exact"
+git push origin FUNCTION_NAME
 ```
 Then go to https://github.com/diasurgical/devilution/pulls and open a new pull request based on your branch.
