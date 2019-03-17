@@ -38,7 +38,7 @@ https://github.com/diasurgical/devilution
 Clone your repo to your local machine and link it to the upstream Diasurgical:
 ```
 git clone https://github.com/YOURNAME/devilution.git
-git remote add diasurgical https://github.com/diasurgical/devilution.git
+git remote add devilution https://github.com/diasurgical/devilution.git
 ```
 
 Each time you start working on a function:
