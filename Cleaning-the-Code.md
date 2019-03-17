@@ -47,7 +47,7 @@ git fetch --all -p
 git checkout -b FUNCTION_NAME devilution/master
 ```
 
-Each time your done:
+Each time you're done:
 ```
 git commit -am "FUNCTION_NAME bin exact"
 git push origin FUNCTION_NAME
