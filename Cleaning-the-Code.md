@@ -1,11 +1,29 @@
-Current status https://github.com/diasurgical/devilution/milestone/3
+You can get an overview of what functions need to be cleaned up on the [Binary identical functions](https://github.com/diasurgical/devilution/milestone/3) milestone.
 
-## Tools
-* https://docs.docker.com/install/
-`docker adduser YOURUSER docker`
+## Tools you will need
+### The gold compiler
+#### Visual Studio 6 Pro/Enterprise
+If you have a copy of VC 6 Pro or Enterprise you can use the Diablo.dsp project file, or simply set `MAKE_BUILD=pdb` in your environment and run `make` from the project root (Visual Studio must be installed in your home folder as VC6).
+#### Docker
+If VC is not available to you we have a [Docker](https://docs.docker.com/install/) image that can be used instead.
+On Debian Docker can be installed by running the following commands:
+```
+sudo apt install docker
+docker adduser ${USER} docker
 reboot
-* https://hub.docker.com/signup
-`docker login`
+```
+After installing you must [create a docker hub account](https://hub.docker.com/signup), and then sign in to Docker on your machine:
+```
+docker login
+```
+To compile you then run the following command from the project root:
+
+```
+docker run --rm -v $(pwd):/root/devilution -e MAKE_BUILD=pdb diasurgical/riivaaja
+```
+Note: Windows users must replace `$(pwd)` with the full path to the project root.
+
+### Compare the generated code
 * https://github.com/diasurgical/devilution-comparer
 
 ## Helpful resources
