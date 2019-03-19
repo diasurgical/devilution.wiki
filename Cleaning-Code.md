@@ -3,7 +3,7 @@ You can get an overview of what functions need to be cleaned up on the [Binary i
 ## Tools you will need
 ### The gold compiler
 #### Visual Studio 6 Pro/Enterprise
-If you have a copy of VC 6 Pro or Enterprise you can use the Diablo.dsp project file, or simply set `MAKE_BUILD=pdb` in your environment and run `make` from the project root (Visual Studio must be installed in your home folder as VC6).
+If you have a copy of VC 6 Pro or Enterprise you can use the Diablo.dsp project file, or simply set `MAKE_BUILD=pdb` in your environment and run [make](http://gnuwin32.sourceforge.net/packages/make.htm) from the project root (Visual Studio must be installed in your home folder as VC6).
 #### Docker
 If VC is not available to you we have a [Docker](https://docs.docker.com/install/) image that can be used instead.
 On Debian/Ubuntu Docker can be installed by running the following commands:
