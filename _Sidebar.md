@@ -1,0 +1,5 @@
+[Tools you will]
+*[The gold compiler]
+**[Visual Studio 6 Pro/Enterprise]
+**[Docker]
+*[Compare the generated code]
