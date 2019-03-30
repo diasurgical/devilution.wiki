@@ -32,7 +32,7 @@ Create a file called wine and place it in your executable path:
 #!/bin/sh
 docker run -v $(pwd):/root/devilution --entrypoint "/usr/bin/wine" diasurgical/riivaaja:stable $(basename $1) $2 $3
 ```
-Mark it as executable `chmod +x wine`
+Mark it as executable `chmod +x wine` and move it `sudo mv wine /usr/local/bin/`
 
 ## Helpful resources
 * https://github.com/diasurgical/scalpel/tree/master/psx/_dump_/3/_dump_c_src_/diabpsx/source
