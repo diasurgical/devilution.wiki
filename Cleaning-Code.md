@@ -24,15 +24,27 @@ docker run --rm -v $(pwd):/root/devilution -e MAKE_BUILD=pdb diasurgical/riivaaj
 Note: Windows users must replace `$(pwd)` with the full path to the project root.
 
 ### Compare the generated code
-* https://github.com/diasurgical/devilution-comparer
+You will need Diablo.exe patched to 1.09b
 
-If you are not on Windows you need a Wine, if you are already using the docker image it can be used instead of installing the full version of wine:
-Create a file called wine and place it in your executable path:
+First download [Devilution Comparer](https://github.com/diasurgical/devilution-comparer/releases). 
+
+If you are not on Windows you need a Wine, if you are already using the docker image it can be used as a headless wine, to do this create a file called wine with the following content:
 ```
 #!/bin/sh
 docker run -v $(pwd):/root/devilution --entrypoint "/usr/bin/wine" diasurgical/riivaaja:stable $(basename $1) $2 $3
 ```
 Mark it as executable `chmod +x wine` and move it `sudo mv wine /usr/local/bin/`
+
+Download the [latest comparer-config.toml](https://raw.githubusercontent.com/diasurgical/devilution-comparer/master/comparer-config.toml).
+
+Run the following command to compare your function to the original:
+```
+./devilution-comparer Diablo_109b.exe Diablo.exe FUNCTION
+```
+This will generate two files `orig.asm` and `compare.asm`, use a diff tool like [DiffMerge](https://sourcegear.com/diffmerge/downloads.php) to compare the two files. For the result to be considered bin exact the two should match up, how ever there are some exceptions to this:
+* Jumps in to other functions (usually on the last line)
+* Global memory addresses (usually in the range 0x400000 - 0x700000) can differ
+* If the function has a `switch` case extra junk may appear at the end of the new function
 
 ## Helpful resources
 * https://github.com/diasurgical/scalpel/tree/master/psx/_dump_/3/_dump_c_src_/diabpsx/source
