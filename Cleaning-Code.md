@@ -26,8 +26,16 @@ Note: Windows users must replace `$(pwd)` with the full path to the project root
 ### Compare the generated code
 * https://github.com/diasurgical/devilution-comparer
 
+If you are not on Windows you need a Wine, if you are already using the docker image it can be used instead of installing the full version of wine:
+Create a file called wine and place it in your executable path:
+```
+#!/bin/sh
+docker run -v $(pwd):/root/devilution --entrypoint "/usr/bin/wine" diasurgical/riivaaja:stable $(basename $1) $2 $3
+```
+Mark it as executable `chmod +x wine`
+
 ## Helpful resources
-* https://github.com/diasurgical/scalpel/blob/master/psx/_dump_/_dump_merge_types_/types.h
+* https://github.com/diasurgical/scalpel/tree/master/psx/_dump_/3/_dump_c_src_/diabpsx/source
 * https://github.com/nomdenom/devil-beta/tree/master/Source
 
 ## The clean up process
