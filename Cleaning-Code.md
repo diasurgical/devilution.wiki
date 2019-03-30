@@ -55,17 +55,6 @@ This will generate two files `orig.asm` and `compare.asm`, use a diff tool like 
 ![](http://www.cs.virginia.edu/~evans/cs216/guides/x86-registers.png)
 [Guide to x86 Assembly](http://www.cs.virginia.edu/~evans/cs216/guides/x86.html)
 
-### Comparing to the original
-
-`docker run -ti --rm -v $(pwd):/root/devilution -e MAKE_BUILD=pdb diasurgical/riivaaja`
-If you are on Windows you will have to replace `$(pwd)` with the project path.
-
-`./devilution-comparer Diablo_109.exe Diablo.exe mpqapi_reg_store_modification_time`
-
-diff `orig.asm` `compare.asm`
-
-Memory addresses are expected to differ as they are currently not aligned.
-
 ## Handling Git
 If you are somewhat unfamiliar with Git here are some easy steps to follow.
 * https://www.gitkraken.com/
