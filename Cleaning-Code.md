@@ -1,4 +1,4 @@
-You can get an overview of what functions need to be cleaned up on the [Binary identical functions](https://github.com/diasurgical/devilution/milestone/3) milestone.
+You can get an overview of what functions need to be cleaned up on the [Binary identical functions](https://github.com/diasurgical/devilution/milestone/4) milestone.
 
 ## Tools you will need
 ### The gold compiler
